@@ -271,6 +271,10 @@
         7
       ],
       [
+        11,
+        7
+      ],
+      [
         22,
         7
       ],
@@ -607,10 +611,6 @@
         15
       ],
       [
-        20,
-        15
-      ],
-      [
         22,
         15
       ],
@@ -939,6 +939,10 @@
         22
       ],
       [
+        12,
+        23
+      ],
+      [
         18,
         23
       ],
@@ -1081,10 +1085,6 @@
         1
       ],
       [
-        4,
-        1
-      ],
-      [
         5,
         1
       ],
@@ -1104,7 +1104,6 @@
     "rotating_initial_directions": [
       0,
       3,
-      3,
       1,
       0,
       3
@@ -1118,8 +1117,8 @@
     "freeze_steps": 5,
     "death_portals": [
       [
-        12,
-        23
+        20,
+        15
       ],
       [
         12,
@@ -1181,7 +1180,8 @@
     "chain_pattern": "kr_sg_kb",
     "backbone": "dense_maze",
     "phased_shortcuts": [],
-    "factor": "dynamic_phased"
+    "factor": "dynamic_phased",
+    "prerun_fixes": "2026-12-04: opening rotating tile (4,1) is plain floor; death tile (12,23) moved to (20,15); (11,7) is a wall, so no death tile can be entered before a blue door that leads to the goal is open"
   },
   "max_steps": 1000
 }
